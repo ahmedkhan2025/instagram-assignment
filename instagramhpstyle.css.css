@@ -1,0 +1,104 @@
+body{
+    background-color: black;
+}
+.dancing-script-<uniquifier> {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+  }
+h1{
+    font-family: "Dancing Script", cursive;
+    color: aliceblue;
+    text-align: end;
+    margin-block-start: -430px;
+    margin-inline-end: 495px;
+    margin-block-end: 40px;
+    font-size: 400%;
+}
+.email{
+    padding-block-start: 10px;
+    padding-inline-end: 130px;
+    padding-block-end: 10px;
+    margin-inline-start: 1130px;
+    border-radius: 9px;
+    background-color: lightgray ;
+}
+.password{
+    padding-block-start: 10px;
+    padding-inline-end: 130px;
+    padding-block-end: 10px;
+    margin-inline-start: 1130px;
+    border-radius: 9px;
+    margin-block-start: 10px;
+    background-color: lightgray ;
+}
+button{
+    background-color: rgb(7, 33, 227);
+    color: white;
+    border-radius: 9px;
+    padding-inline-end: 135px;
+    padding-inline-start: 140px;
+    padding-block-start: 10px;
+    padding-block-end: 10px;
+    margin-inline-start: 1130px;
+    margin-block-start: 10px;
+}
+p{
+    padding-block-start: 10px;
+    padding-block-end: 10px;
+    margin-inline-start: 1200px;
+    color: white;
+}
+.facebook{
+    margin-inline-start: 1220px;
+}
+img{
+    padding: 0px;
+    margin-left: 500px;
+    margin-top: 200px;
+}
+.button{
+    background-color: black;
+    border: 1px solid black ;
+    margin-top: 10px;
+    padding-left: 35px;
+    padding-right: 0px;
+    font-size: 130%;
+    cursor: pointer;
+    position: absolute;
+}
+.button::after {
+    content: "";
+    position: absolute;
+    bottom: 10px; 
+    right: 0;
+    height: 2px;
+    background-color: white;
+}
+.button:hover::after {
+    width: 87%;
+}
+.p{
+    color: white;
+    margin-top: 4%;
+}
+.lastline{
+    color: gray;
+    display: inline-flex;
+    word-spacing: 5px;
+    margin-left: 365px;
+    margin-top: 150px;
+}
+.lastline::after {
+    content: "";
+    position: absolute;
+    bottom: 75px; 
+    right: 0;
+    height: 2px;
+    background-color: white;
+}
+.lastline:hover:after {
+    width: 57.8%;
+    margin-right: 440px;
+
